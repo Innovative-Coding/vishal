@@ -1,0 +1,262 @@
+/* =========================================================
+   ROOISTA DESIGN SYSTEM
+   Shared visual tokens and shell primitives for every panel.
+========================================================= */
+
+:root {
+  --rooista-ink: #172033;
+  --rooista-muted: #64748b;
+  --rooista-subtle: #94a3b8;
+  --rooista-border: #e2e8f0;
+  --rooista-surface: #ffffff;
+  --rooista-canvas: #f8fafc;
+  --rooista-brand: #f45b1c;
+  --rooista-brand-soft: #fff1e9;
+  --rooista-action: #465fe5;
+  --rooista-action-soft: #eef2ff;
+  --rooista-sidebar: #ffffff;
+  --rooista-sidebar-border: #e2e8f0;
+  --rooista-sidebar-text: #475569;
+  --rooista-sidebar-active: #eef2ff;
+  --rooista-sidebar-active-text: #465fe5;
+  --rooista-radius: 12px;
+  --rooista-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+/* ------------------------------
+   Application canvas and type
+------------------------------ */
+
+.rooista-app {
+  min-height: calc(100vh - 4rem);
+  background: var(--rooista-canvas);
+  color: var(--rooista-ink);
+}
+
+.rooista-sidebar {
+  background: var(--rooista-sidebar);
+  color: var(--rooista-sidebar-text);
+  border-color: var(--rooista-sidebar-border);
+}
+
+.rooista-sidebar-item {
+  color: var(--rooista-sidebar-text);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.rooista-sidebar-item:hover,
+.rooista-sidebar-item[data-active="true"] {
+  background: var(--rooista-sidebar-active);
+  color: var(--rooista-sidebar-active-text);
+}
+
+.rooista-brand-mark {
+  background: var(--rooista-brand);
+  color: #ffffff;
+}
+
+.rooista-surface {
+  background: var(--rooista-surface);
+  border: 1px solid var(--rooista-border);
+  border-radius: var(--rooista-radius);
+  box-shadow: var(--rooista-shadow);
+}
+
+.rooista-muted {
+  color: var(--rooista-muted);
+}
+
+.rooista-page-title {
+  color: var(--rooista-ink);
+  letter-spacing: -0.02em;
+}
+
+/* ------------------------------
+   Shared controls and states
+------------------------------ */
+
+.rooista-primary-button {
+  background: var(--rooista-action);
+  color: #ffffff;
+  border-radius: 8px;
+  transition: filter 160ms ease, transform 160ms ease;
+}
+
+.rooista-primary-button:hover {
+  filter: brightness(0.94);
+}
+
+.rooista-input {
+  border: 1px solid var(--rooista-border);
+  background: var(--rooista-surface);
+  color: var(--rooista-ink);
+  border-radius: 8px;
+  outline: none;
+}
+
+.rooista-input:focus {
+  border-color: var(--rooista-action);
+  box-shadow: 0 0 0 3px rgba(70, 95, 229, 0.12);
+}
+
+.rooista-status-pending {
+  background: #fffbeb;
+  color: #b45309;
+}
+
+.rooista-status-success {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.rooista-status-danger {
+  background: #fff1f2;
+  color: #be123c;
+}
+
+.rooista-empty-state {
+  border: 1px dashed var(--rooista-border);
+  background: #f8fafc;
+  border-radius: var(--rooista-radius);
+}
+
+/* ------------------------------
+   Owner onboarding typography and controls
+------------------------------ */
+
+.rooista-onboarding {
+  font-size: 0.9375rem;
+}
+
+.rooista-onboarding h1 {
+  font-size: clamp(1.25rem, 1.05rem + 0.55vw, 1.75rem);
+  line-height: 1.2;
+  color: var(--rooista-ink);
+}
+
+.rooista-onboarding h2 {
+  font-size: clamp(0.9375rem, 0.88rem + 0.15vw, 1.0625rem);
+  line-height: 1.35;
+  color: var(--rooista-ink);
+}
+
+.rooista-onboarding p,
+.rooista-onboarding label,
+.rooista-onboarding button,
+.rooista-onboarding input,
+.rooista-onboarding select,
+.rooista-onboarding textarea {
+  font-size: clamp(0.8125rem, 0.78rem + 0.1vw, 0.9375rem);
+  line-height: 1.45;
+}
+
+.rooista-onboarding [class*="text-[10px]"],
+.rooista-onboarding [class*="text-xs"] {
+  font-size: 0.75rem !important;
+  line-height: 1.4;
+}
+
+.rooista-onboarding [class*="text-xl"],
+.rooista-onboarding [class*="text-2xl"] {
+  line-height: 1.2;
+}
+
+.rooista-onboarding input,
+.rooista-onboarding select,
+.rooista-onboarding textarea {
+  min-height: 42px;
+}
+
+.rooista-onboarding textarea {
+  min-height: 112px;
+  resize: vertical;
+}
+
+.rooista-onboarding .rooista-surface {
+  box-shadow: var(--rooista-shadow);
+}
+
+.rooista-onboarding .bg-slate-800\/50,
+.rooista-onboarding .bg-slate-900\/10,
+.rooista-onboarding .bg-slate-900,
+.rooista-onboarding .bg-slate-700 {
+  background: var(--rooista-surface) !important;
+  color: var(--rooista-ink) !important;
+  border-color: var(--rooista-border) !important;
+}
+
+.rooista-onboarding .border-slate-600,
+.rooista-onboarding .border-slate-700 {
+  border-color: var(--rooista-border) !important;
+}
+
+.rooista-onboarding .bg-blue-900\/20,
+.rooista-onboarding .bg-yellow-900\/20,
+.rooista-onboarding .bg-green-900\/20,
+.rooista-onboarding .bg-red-900\/20 {
+  background: var(--rooista-action-soft) !important;
+  border-color: var(--rooista-border) !important;
+}
+
+.rooista-onboarding .text-white,
+.rooista-onboarding .text-slate-200,
+.rooista-onboarding .text-slate-300 {
+  color: var(--rooista-ink) !important;
+}
+
+.rooista-onboarding .text-slate-400,
+.rooista-onboarding .text-slate-500 {
+  color: var(--rooista-muted) !important;
+}
+
+@media (max-width: 640px) {
+  .rooista-onboarding {
+    font-size: 0.875rem;
+  }
+
+  .rooista-onboarding .rooista-surface {
+    border-radius: 10px;
+  }
+
+  .rooista-onboarding input,
+  .rooista-onboarding select,
+  .rooista-onboarding textarea {
+    min-height: 40px;
+  }
+}
+
+/* ------------------------------
+   Legacy panel compatibility
+   These selectors let existing dense JSX consume the same tokens while
+   individual panels are gradually refactored into semantic class names.
+------------------------------ */
+
+[class*="w-[238px]"][class*="bg-[#071a35]"],
+[class*="w-[238px]"][class*="bg-white"],
+[class*="w-[252px]"][class*="bg-white"] {
+  background: var(--rooista-sidebar) !important;
+  color: var(--rooista-sidebar-text) !important;
+  border-color: var(--rooista-sidebar-border) !important;
+}
+
+[class*="w-[238px]"] button,
+[class*="w-[252px]"] button {
+  color: var(--rooista-sidebar-text);
+}
+
+[class*="w-[238px]"] button:hover,
+[class*="w-[252px]"] button:hover {
+  background: var(--rooista-sidebar-active);
+  color: var(--rooista-sidebar-active-text);
+}
+
+[class*="w-[238px]"] button[class*="bg-[#5347e8]"] {
+  background: var(--rooista-sidebar-active) !important;
+  color: var(--rooista-sidebar-active-text) !important;
+}
+
+[class*="min-h-[calc(100vh-4rem)]"][class*="bg-[#f8fafc]"],
+[class*="min-h-screen"][class*="bg-slate-950"] {
+  background: var(--rooista-canvas) !important;
+  color: var(--rooista-ink) !important;
+}
